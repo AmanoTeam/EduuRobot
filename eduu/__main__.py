@@ -25,9 +25,8 @@ logger = logging.getLogger(__name__)
 
 try:
     import uvloop
-
-    uvloop.install()
 except ImportError:
+    uvloop = None
     if platform.system() != "Windows":
         logger.warning("uvloop is not installed and therefore will be disabled.")
 
@@ -54,13 +53,8 @@ async def main():
 
 
 if __name__ == "__main__":
-    # open new asyncio event loop
-    event_policy = asyncio.get_event_loop_policy()
-    event_loop = event_policy.new_event_loop()
-    asyncio.set_event_loop(event_loop)
-
-    # start the bot
-    event_loop.run_until_complete(main())
-
-    # close asyncio event loop
-    event_loop.close()
+    # start the bot, using uvloop when available
+    if uvloop is not None:
+        uvloop.run(main())
+    else:
+        asyncio.run(main())
