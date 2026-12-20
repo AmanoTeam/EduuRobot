@@ -11,14 +11,14 @@ dependencies = [
   "humanfriendly",
   "oxigram>=0.1.0",
   "meval==2.5",
-  "Pillow>=12.2.0,<13.0.0",
+  "Pillow>=13.0.0,<14.0.0",
   "pytio",
   "regex",
   "speedtest-cli",
   # Using uvloop to increase general speed and stability. Ignored under Windows
-  "uvloop>=0.21.0,<1.0.0; platform_system != 'Windows'",
+  "uvloop>=0.24.0,<1.0.0; platform_system != 'Windows'",
   "yarl",
-  "yt-dlp==2026.3.17",
+  "yt-dlp==2026.12.12",
 ]
 requires-python = ">=3.12"
 
