@@ -20,6 +20,8 @@ if TYPE_CHECKING:
 
     from oxigram import Client
 
+logger = logging.getLogger(__name__)
+
 enabled_locales: list[str] = [
     "en-GB",  # English (United Kingdom)
     "en-US",  # English (United States)
@@ -61,7 +63,7 @@ def cache_locales(locales: list[str]) -> dict[str, dict[str, str]]:
         file = Path("locales", f"{locale}.json")
 
         if not file.exists():
-            logging.warning(
+            logger.warning(
                 "Unable to find locale %s. This locale will fallback to %s",
                 locale,
                 default_language,
@@ -71,7 +73,7 @@ def cache_locales(locales: list[str]) -> dict[str, dict[str, str]]:
         locale_keys = json.load(file.open("r", encoding="utf8"))
 
         if "_meta_language_name" not in locale_keys or "_meta_language_flag" not in locale_keys:
-            logging.warning(
+            logger.warning(
                 "Locale has required keys _meta_language_name or _meta_language_flag missing."
                 " This locale will not be loaded."
             )

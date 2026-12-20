@@ -8,7 +8,8 @@ conn = database.get_conn()
 
 async def add_filter(chat_id, trigger, raw_data, file_id, filter_type):
     await conn.execute(
-        "INSERT INTO filters(chat_id, filter_name, raw_data, file_id, filter_type) VALUES(?, ?, ?, ?, ?)",
+        "INSERT INTO filters(chat_id, filter_name, raw_data, file_id, filter_type) "
+        "VALUES(?, ?, ?, ?, ?)",
         (chat_id, trigger, raw_data, file_id, filter_type),
     )
     await conn.commit()
@@ -16,7 +17,8 @@ async def add_filter(chat_id, trigger, raw_data, file_id, filter_type):
 
 async def update_filter(chat_id, trigger, raw_data, file_id, filter_type):
     await conn.execute(
-        "UPDATE filters SET raw_data = ?, file_id = ?, filter_type = ? WHERE chat_id = ? AND filter_name = ?",
+        "UPDATE filters SET raw_data = ?, file_id = ?, filter_type = ? "
+        "WHERE chat_id = ? AND filter_name = ?",
         (raw_data, file_id, filter_type, chat_id, trigger),
     )
     await conn.commit()

@@ -8,7 +8,8 @@ conn = database.get_conn()
 
 async def add_note(chat_id, trigger, raw_data, file_id, note_type):
     await conn.execute(
-        "INSERT INTO notes(chat_id, note_name, raw_data, file_id, note_type) VALUES(?, ?, ?, ?, ?)",
+        "INSERT INTO notes(chat_id, note_name, raw_data, file_id, note_type) "
+        "VALUES(?, ?, ?, ?, ?)",
         (chat_id, trigger, raw_data, file_id, note_type),
     )
     await conn.commit()
@@ -16,7 +17,8 @@ async def add_note(chat_id, trigger, raw_data, file_id, note_type):
 
 async def update_note(chat_id, trigger, raw_data, file_id, note_type):
     await conn.execute(
-        "UPDATE notes SET raw_data = ?, file_id = ?, note_type = ? WHERE chat_id = ? AND note_name = ?",
+        "UPDATE notes SET raw_data = ?, file_id = ?, note_type = ? "
+        "WHERE chat_id = ? AND note_name = ?",
         (raw_data, file_id, note_type, chat_id, trigger),
     )
     await conn.commit()

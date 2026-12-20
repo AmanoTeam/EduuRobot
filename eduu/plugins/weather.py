@@ -171,7 +171,9 @@ async def weather(c: Client, m: InlineQuery | Message, s: Strings):
                     feels_like=obs_dict["temperatureFeelsLike"],
                     air_humidity=obs_dict["relativeHumidity"],
                     wind_speed=obs_dict["windSpeed"],
-                    overview=f"{get_status_emoji(obs_dict['iconCode'])} {obs_dict['wxPhraseLong']}",
+                    overview=(
+                        f"{get_status_emoji(obs_dict['iconCode'])} {obs_dict['wxPhraseLong']}"
+                    ),
                 ),
                 input_message_content=InputTextMessageContent(
                     message_text=res,

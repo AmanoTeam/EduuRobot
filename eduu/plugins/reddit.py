@@ -48,7 +48,10 @@ async def reddit(c: Client, m: Message, s: Strings):
         nsfw = "NSFW" if post["data"]["over_18"] else "SFW"
         comments = s("reddit_comments").format(post["data"]["num_comments"])
 
-        post_item = f" - <a href='{post_url}'>{post_title}</a> &lt;{nsfw}&gt; - <a href='{post_url}'>{comments}</a>"
+        post_item = (
+            f" - <a href='{post_url}'>{post_title}</a> &lt;{nsfw}&gt; "
+            f"- <a href='{post_url}'>{comments}</a>"
+        )
         feed_items.append(post_item)
 
     if not feed_items:

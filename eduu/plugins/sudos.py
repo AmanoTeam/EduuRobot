@@ -288,5 +288,7 @@ async def getchatcmd(c: Client, m: Message):
         return
 
     await m.reply_text(
-        f"<b>Title:</b> {targetchat.title}\n<b>Username:</b> {targetchat.username}\n<b>Members:</b> {targetchat.members_count}"
+        f"<b>Title:</b> {targetchat.title}\n"
+        f"<b>Username:</b> {targetchat.username}\n"
+        f"<b>Members:</b> {targetchat.members_count}"
     )

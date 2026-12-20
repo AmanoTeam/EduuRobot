@@ -121,7 +121,10 @@ async def ytdlcmd(c: Client, m: Message, s: Strings):
         title = yt["title"]
 
     text = f"🎧 <b>{performer}</b> - <i>{title}</i>\n"
-    text += f"💾 <code>{pretty_size(afsize)}</code> (audio) / <code>{pretty_size(int(vfsize))}</code> (video)\n"
+    text += (
+        f"💾 <code>{pretty_size(afsize)}</code> (audio) / "
+        f"<code>{pretty_size(int(vfsize))}</code> (video)\n"
+    )
     text += f"⏳ <code>{datetime.timedelta(seconds=yt.get('duration'))}</code>"
 
     await m.reply_text(text, reply_markup=keyboard)
