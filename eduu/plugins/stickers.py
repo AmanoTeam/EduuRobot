@@ -1,22 +1,23 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2018-2026 Amano LLC
 
+import secrets
 from io import BytesIO
 
 from emoji_regex import emoji_regex
-from hydrogram import Client, filters
-from hydrogram.enums import MessageEntityType
-from hydrogram.errors import PeerIdInvalid, StickersetInvalid
-from hydrogram.raw.functions.messages import GetStickerSet, SendMedia
-from hydrogram.raw.functions.stickers import AddStickerToSet, CreateStickerSet
-from hydrogram.raw.types import (
+from oxigram import Client, filters
+from oxigram.enums import MessageEntityType
+from oxigram.errors import PeerIdInvalid, StickersetInvalid
+from oxigram.raw.functions.messages import GetStickerSet, SendMedia
+from oxigram.raw.functions.stickers import AddStickerToSet, CreateStickerSet
+from oxigram.raw.types import (
     DocumentAttributeFilename,
     InputDocument,
     InputMediaUploadedDocument,
     InputStickerSetItem,
     InputStickerSetShortName,
 )
-from hydrogram.types import InlineKeyboardButton, InlineKeyboardMarkup, Message
+from oxigram.types import InlineKeyboardButton, InlineKeyboardMarkup, Message
 from PIL import Image, ImageOps
 
 from config import LOG_CHAT, PREFIXES
@@ -138,7 +139,7 @@ async def kang_sticker(c: Client, m: Message, s: Strings):
                     attributes=[DocumentAttributeFilename(file_name="sticker.png")],
                 ),
                 message=f"#Sticker kang by UserID -> {m.from_user.id}",
-                random_id=c.rnd_id(),
+                random_id=secrets.randbits(63),
             )
         )
         stkr_file = media.updates[-1].message.media.document

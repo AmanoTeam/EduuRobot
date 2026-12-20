@@ -4,11 +4,11 @@
 import logging
 import time
 
-import hydrogram
-from hydrogram import Client
-from hydrogram.enums import ParseMode
-from hydrogram.errors import BadRequest
-from hydrogram.raw.all import layer
+import oxigram
+from oxigram import Client
+from oxigram.enums import ParseMode
+from oxigram.errors import BadRequest
+from oxigram.raw import layer
 
 from config import API_HASH, API_ID, DISABLED_PLUGINS, LOG_CHAT, TOKEN, WORKERS
 
@@ -39,9 +39,9 @@ class Eduu(Client):
         self.start_time = time.time()
 
         logger.info(
-            "Eduu running with Hydrogram v%s (Layer %s) started on @%s. Hi!",
-            hydrogram.__version__,
-            layer,
+            "Eduu running with oxigram v%s (Layer %s) started on @%s. Hi!",
+            oxigram.__version__,
+            layer(),
             self.me.username,
         )
 
@@ -53,7 +53,7 @@ class Eduu(Client):
         start_message = (
             "<b>EduuRobot started!</b>\n\n"
             f"<b>Version number:</b> <code>r{__version_number__} ({__commit__})</code>\n"
-            f"<b>Hydrogram:</b> <code>v{hydrogram.__version__}</code>"
+            f"<b>oxigram:</b> <code>v{oxigram.__version__}</code>"
         )
 
         try:

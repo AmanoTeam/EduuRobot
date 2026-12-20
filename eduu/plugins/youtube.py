@@ -8,10 +8,9 @@ import shutil
 import tempfile
 from pathlib import Path
 
-from hydrogram import Client, filters
-from hydrogram.errors import BadRequest
-from hydrogram.helpers import ikb
-from hydrogram.types import CallbackQuery, Message
+from oxigram import Client, filters
+from oxigram.errors import BadRequest
+from oxigram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
 from yt_dlp import YoutubeDL
 
 from config import PREFIXES
@@ -102,18 +101,18 @@ async def ytdlcmd(c: Client, m: Message, s: Strings):
         if f["ext"] == "mp4" and f.get("filesize") is not None:
             vfsize = f["filesize"] or 0
 
-    keyboard = [
+    keyboard = InlineKeyboardMarkup([
         [
-            (
+            InlineKeyboardButton(
                 s("ytdl_audio_button"),
-                f"_aud.{yt['id']}|{afsize}|{temp}|{m.chat.id}|{user}|{m.id}",
+                callback_data=f"_aud.{yt['id']}|{afsize}|{temp}|{m.chat.id}|{user}|{m.id}",
             ),
-            (
+            InlineKeyboardButton(
                 s("ytdl_video_button"),
-                f"_vid.{yt['id']}|{vfsize}|{temp}|{m.chat.id}|{user}|{m.id}",
+                callback_data=f"_vid.{yt['id']}|{vfsize}|{temp}|{m.chat.id}|{user}|{m.id}",
             ),
         ]
-    ]
+    ])
 
     if " - " in yt["title"]:
         performer, title = yt["title"].rsplit(" - ", 1)
@@ -125,7 +124,7 @@ async def ytdlcmd(c: Client, m: Message, s: Strings):
     text += f"💾 <code>{pretty_size(afsize)}</code> (audio) / <code>{pretty_size(int(vfsize))}</code> (video)\n"
     text += f"⏳ <code>{datetime.timedelta(seconds=yt.get('duration'))}</code>"
 
-    await m.reply_text(text, reply_markup=ikb(keyboard))
+    await m.reply_text(text, reply_markup=keyboard)
 
 
 @Client.on_callback_query(filters.regex("^(_(vid|aud))"))

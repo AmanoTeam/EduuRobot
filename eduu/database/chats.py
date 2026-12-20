@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2018-2026 Amano LLC
 
-from hydrogram.enums import ChatType
+from oxigram.enums import ChatType
 
 from eduu.database import database
 from eduu.utils.consts import GROUP_TYPES

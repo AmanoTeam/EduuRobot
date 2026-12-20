@@ -6,7 +6,7 @@ import logging
 import platform
 import sys
 
-from hydrogram import idle
+from oxigram import idle
 
 from .bot import Eduu
 from .database import database
@@ -19,8 +19,7 @@ logging.basicConfig(
 )
 
 # To avoid some annoying log
-logging.getLogger("hydrogram.syncer").setLevel(logging.WARNING)
-logging.getLogger("hydrogram.client").setLevel(logging.WARNING)
+logging.getLogger("oxigram.client").setLevel(logging.WARNING)
 
 logger = logging.getLogger(__name__)
 

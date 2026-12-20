@@ -5,9 +5,9 @@ from __future__ import annotations
 
 from itertools import zip_longest
 
-from hydrogram import Client, filters
-from hydrogram.enums import ChatType
-from hydrogram.types import (
+from oxigram import Client, filters
+from oxigram.enums import ChatType
+from oxigram.types import (
     CallbackQuery,
     InlineKeyboardButton,
     InlineKeyboardMarkup,

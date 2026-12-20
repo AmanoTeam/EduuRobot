@@ -4,10 +4,10 @@
 import re
 from collections.abc import Iterable
 
-from hydrogram import Client, filters
-from hydrogram.enums import ParseMode
-from hydrogram.errors import PeerIdInvalid, UserIdInvalid, UsernameInvalid
-from hydrogram.types import (
+from oxigram import Client, filters
+from oxigram.enums import ParseMode
+from oxigram.errors import PeerIdInvalid, UserIdInvalid, UsernameInvalid
+from oxigram.types import (
     InlineKeyboardMarkup,
     InlineQuery,
     InlineQueryResultArticle,

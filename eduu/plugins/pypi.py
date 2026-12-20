@@ -4,8 +4,8 @@
 import html
 import re
 
-from hydrogram import Client, filters
-from hydrogram.types import InlineKeyboardButton, InlineKeyboardMarkup, Message
+from oxigram import Client, filters
+from oxigram.types import InlineKeyboardButton, InlineKeyboardMarkup, Message
 
 from config import PREFIXES
 from eduu.utils import commands, http

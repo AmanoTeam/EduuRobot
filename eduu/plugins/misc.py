@@ -5,10 +5,10 @@ import re
 from html import escape
 from urllib.parse import quote, unquote
 
-from hydrogram import Client, filters
-from hydrogram.enums import ChatMembersFilter, ParseMode
-from hydrogram.errors import BadRequest
-from hydrogram.types import InlineKeyboardMarkup, Message
+from oxigram import Client, filters
+from oxigram.enums import ChatMembersFilter, ParseMode
+from oxigram.errors import BadRequest
+from oxigram.types import InlineKeyboardMarkup, Message
 
 from config import LOG_CHAT, PREFIXES
 from eduu.utils import button_parser, commands, http

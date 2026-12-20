@@ -1,7 +1,7 @@
 [project]
 name = "eduu"
 version = "0.0.0"
-description = "A multipurpose Telegram Bot made with Hydrogram and asynchronous programming."
+description = "A multipurpose Telegram Bot made with oxigram and asynchronous programming."
 readme = "README.rst"
 
 dependencies = [
@@ -9,13 +9,12 @@ dependencies = [
   "gpytranslate==2.1.0",
   "curl_cffi",
   "humanfriendly",
-  "hydrogram @ https://github.com/hydrogram/hydrogram/archive/dev.zip",
+  "oxigram>=0.1.0",
   "meval==2.5",
   "Pillow>=12.2.0,<13.0.0",
   "pytio",
   "regex",
   "speedtest-cli",
-  "tgcrypto",
   # Using uvloop to increase general speed and stability. Ignored under Windows
   "uvloop>=0.21.0,<1.0.0; platform_system != 'Windows'",
   "yarl",

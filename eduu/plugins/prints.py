@@ -5,9 +5,9 @@ import uuid
 from json import JSONDecodeError
 
 from curl_cffi.requests.exceptions import HTTPError
-from hydrogram import Client, filters
-from hydrogram.enums import MessageEntityType
-from hydrogram.types import Message
+from oxigram import Client, filters
+from oxigram.enums import MessageEntityType
+from oxigram.types import Message
 
 from config import PREFIXES
 from eduu.utils import commands, http

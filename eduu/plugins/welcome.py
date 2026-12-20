@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2018-2026 Amano LLC
 
-from hydrogram import Client, filters
-from hydrogram.enums import ParseMode
-from hydrogram.errors import BadRequest
-from hydrogram.types import ChatPrivileges, InlineKeyboardMarkup, Message
+from oxigram import Client, filters
+from oxigram.enums import ParseMode
+from oxigram.errors import BadRequest
+from oxigram.types import ChatPrivileges, InlineKeyboardMarkup, Message
 
 from config import PREFIXES
 from eduu.database.welcome import get_welcome, set_welcome, toggle_welcome

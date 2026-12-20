@@ -7,7 +7,7 @@ EduuRobot
 
 |License| |Codacy| |Weblate| |Black| |Telegram Channel| |Telegram Chat|
 
-A multipurpose Telegram Bot made with Hydrogram and asynchronous programming.
+A multipurpose Telegram Bot made with oxigram and asynchronous programming.
 
 
 Requirements

@@ -17,10 +17,10 @@ from typing import TYPE_CHECKING
 
 import humanfriendly
 import speedtest
-from hydrogram import Client, filters
-from hydrogram.enums import ChatType
-from hydrogram.errors import RPCError
 from meval import meval
+from oxigram import Client, filters
+from oxigram.enums import ChatType
+from oxigram.errors import RPCError
 
 from config import DATABASE_PATH
 from eduu.database import database
@@ -29,7 +29,7 @@ from eduu.utils import sudofilter
 from eduu.utils.localization import Strings, use_chat_lang
 
 if TYPE_CHECKING:
-    from hydrogram.types import Message
+    from oxigram.types import Message
 
 prefix: list | str = "!"
 

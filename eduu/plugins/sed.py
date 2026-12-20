@@ -4,8 +4,8 @@
 import html
 
 import regex
-from hydrogram import Client, filters
-from hydrogram.types import Message
+from oxigram import Client, filters
+from oxigram.types import Message
 
 from eduu.utils.localization import Strings, use_chat_lang
 

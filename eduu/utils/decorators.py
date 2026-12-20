@@ -7,9 +7,9 @@ import asyncio
 from functools import partial, wraps
 from typing import TYPE_CHECKING
 
-from hydrogram import Client, StopPropagation
-from hydrogram.enums import ChatType
-from hydrogram.types import CallbackQuery, ChatPrivileges, Message
+from oxigram import Client, StopPropagation
+from oxigram.enums import ChatType
+from oxigram.types import CallbackQuery, ChatPrivileges, Message
 
 from eduu.utils.localization import (
     get_lang,

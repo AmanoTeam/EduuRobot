@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2018-2026 Amano LLC
 
-from hydrogram import Client, filters
-from hydrogram.types import Message
+from oxigram import Client, filters
+from oxigram.types import Message
 
 from config import PREFIXES
 from eduu.utils import commands

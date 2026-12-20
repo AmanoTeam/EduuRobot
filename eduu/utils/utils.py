@@ -13,9 +13,9 @@ from string import Formatter
 from typing import TYPE_CHECKING
 
 from curl_cffi.requests import AsyncSession
-from hydrogram import Client, filters
-from hydrogram.enums import ChatMemberStatus, MessageEntityType
-from hydrogram.types import (
+from oxigram import Client, filters
+from oxigram.enums import ChatMemberStatus, MessageEntityType
+from oxigram.types import (
     CallbackQuery,
     ChatPrivileges,
     InlineKeyboardButton,

@@ -4,10 +4,10 @@
 import html
 from contextlib import suppress
 
-from hydrogram import Client, filters
-from hydrogram.enums import ChatMemberStatus
-from hydrogram.errors import BadRequest, UserNotParticipant
-from hydrogram.types import Message
+from oxigram import Client, filters
+from oxigram.enums import ChatMemberStatus
+from oxigram.errors import BadRequest, UserNotParticipant
+from oxigram.types import Message
 
 from config import PREFIXES
 from eduu.utils import commands

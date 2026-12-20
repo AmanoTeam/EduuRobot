@@ -3,9 +3,9 @@
 
 import re
 
-from hydrogram import Client, filters
-from hydrogram.enums import ParseMode
-from hydrogram.types import InlineKeyboardMarkup, Message
+from oxigram import Client, filters
+from oxigram.enums import ParseMode
+from oxigram.types import InlineKeyboardMarkup, Message
 
 from config import PREFIXES
 from eduu.database.notes import add_note, get_all_notes, rm_note, update_note

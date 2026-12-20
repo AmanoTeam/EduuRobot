@@ -10,15 +10,15 @@ from functools import partial
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from hydrogram.enums import ChatType
-from hydrogram.types import CallbackQuery, InlineQuery, Message
+from oxigram.enums import ChatType
+from oxigram.types import CallbackQuery, InlineQuery, Message
 
 from eduu.database.localization import get_db_lang
 
 if TYPE_CHECKING:
     from collections.abc import Coroutine
 
-    from hydrogram import Client
+    from oxigram import Client
 
 enabled_locales: list[str] = [
     "en-GB",  # English (United Kingdom)

@@ -3,8 +3,8 @@
 
 from __future__ import annotations
 
-from hydrogram import Client, filters
-from hydrogram.types import (
+from oxigram import Client, filters
+from oxigram.types import (
     CallbackQuery,
     InlineKeyboardButton,
     InlineKeyboardMarkup,

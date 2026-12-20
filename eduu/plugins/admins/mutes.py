@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2018-2026 Amano LLC
 
-from hydrogram import Client, filters
-from hydrogram.types import ChatPermissions, ChatPrivileges, Message
+from oxigram import Client, filters
+from oxigram.types import ChatPermissions, ChatPrivileges, Message
 
 from config import PREFIXES
 from eduu.utils import commands, extract_time, get_reason_text, get_target_user

@@ -1,8 +1,8 @@
 import html
 from uuid import uuid4
 
-from hydrogram import Client
-from hydrogram.types import (
+from oxigram import Client
+from oxigram.types import (
     InlineKeyboardButton,
     InlineKeyboardMarkup,
     InlineQuery,

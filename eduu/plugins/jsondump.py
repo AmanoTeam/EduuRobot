@@ -5,8 +5,8 @@ import html
 import io
 import json
 
-from hydrogram import Client, filters
-from hydrogram.types import Message
+from oxigram import Client, filters
+from oxigram.types import Message
 
 from config import PREFIXES
 from eduu.utils import commands

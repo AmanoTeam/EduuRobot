@@ -3,7 +3,7 @@
 
 from __future__ import annotations
 
-from hydrogram.enums import ChatType
+from oxigram.enums import ChatType
 
 from eduu.utils.consts import GROUP_TYPES
 

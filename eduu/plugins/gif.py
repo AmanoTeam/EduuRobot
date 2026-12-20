@@ -3,8 +3,8 @@
 
 import logging
 
-from hydrogram import Client, filters
-from hydrogram.types import Message
+from oxigram import Client, filters
+from oxigram.types import Message
 
 from config import PREFIXES, TENOR_API_KEY
 from eduu.utils import commands, http
